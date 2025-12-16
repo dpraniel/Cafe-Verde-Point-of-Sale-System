@@ -1,0 +1,353 @@
+/* ===========================
+   GLOBAL
+=========================== */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(#f3f6f1, #e8eee3);
+  color: #2f3e2f;
+}
+
+/* ===========================
+   TOP BAR
+=========================== */
+.top-bar {
+  height: 70px;
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand img {
+  width: 40px;
+  height: 40px;
+  border-radius: 25px;
+}
+
+.brand span {
+  font-size: 18px;
+  font-weight: 700;
+  color: #3a5d3a;
+}
+
+.badge {
+  background: linear-gradient(135deg, #e7efe4, #f2f7ee);
+  color: #3a5d3a;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: inset 0 0 0 1px rgba(58, 93, 58, 0.15);
+}
+
+.back-btn {
+  background: #f3f6f1;
+  border: 1px solid #3a5d3a;
+  color: #3a5d3a;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+}
+
+.back-btn:hover {
+  background: #e7efe4;
+  text-decoration: underline;
+}
+
+/* ===========================
+   LAYOUT
+=========================== */
+.billing-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 30px;
+  padding: 0 20px;
+}
+
+/* ===========================
+   CARDS
+=========================== */
+.summary-box,
+.payment-box {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.summary-box {
+  max-height: calc(100vh - 180px);
+  overflow-y: auto;
+  font-weight: 700;
+}
+
+/* ❌ REMOVED sticky — this fixes the issue */
+.payment-box {
+  height: fit-content;
+}
+
+/* ===========================
+   HEADINGS
+=========================== */
+.summary-box h2,
+.payment-box h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #3a5d3a;
+}
+
+/* ===========================
+   ORDER SUMMARY
+=========================== */
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.summary-box .row:not(.total) {
+  color: #556b55;
+}
+
+.row strong {
+  font-weight: 600;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 14px 0;
+}
+
+.total {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* PAYMENT SECTION */
+.payment-box label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 800;
+  margin-top: 14px;
+}
+
+.payment-box label:first-child {
+  margin-top: 0;
+}
+
+.radio-group {
+  background: #f4f8f1;
+  padding: 10px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.radio-group label:hover {
+  background: #e7f0e2;
+}
+
+.radio-group input {
+  accent-color: #3a5d3a;
+}
+
+/* INPUTS */
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+input[type="number"]:focus {
+  outline: none;
+  border-color: #3a5d3a;
+}
+
+/* CHANGE DISPLAY */
+#change {
+  color: #3a5d3a;
+}
+
+/* CONFIRM BUTTON */
+button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(135deg, #3a5d3a, #2f4a2f);
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #cfd9c9;
+  cursor: not-allowed;
+}
+
+/*RESPONSIVE*/
+@media (max-width: 900px) {
+  .billing-container {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-box {
+    max-height: none;
+  }
+}
+/* COMPACT BILLING MODE */
+
+/* Reduce heading spacing */
+.payment-box h2 {
+  margin-bottom: 14px;
+}
+
+/* Reduce label spacing */
+.payment-box label {
+  margin-top: 10px;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+/* Make radio groups tighter */
+.radio-group {
+  padding: 8px;
+  margin-bottom: 12px;
+}
+
+/* Reduce radio item height */
+.radio-group label {
+  padding: 6px 8px;
+  font-size: 14px;
+}
+
+/* Make cash input smaller */
+input[type="number"] {
+  padding: 10px;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+/* Reduce change spacing */
+.payment-box .row {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* Slightly smaller confirm button */
+button {
+  padding: 12px;
+  font-size: 15px;
+  margin-top: 8px;
+}
+/* GREEN CARD HEADERS */
+
+/* Target both headers */
+.summary-box h2,
+.payment-box h2 {
+  background: linear-gradient(135deg, #3a5d3a, #2f4a2f);
+  color: #ffffff;
+  padding: 14px 20px;
+  margin: -26px -26px 20px -26px; /* pull header to edges */
+  border-radius: 18px 18px 0 0;
+  font-size: 20px;
+}
+/*TOP NAV */
+.top-nav {
+  height: 70px;
+  background: #fff;
+  border-bottom: 1px solid #e2e2e2;
+  padding: 0 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.nav-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 25px;
+}
+
+.nav-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2f4f2f;
+  letter-spacing: 0.2px;
+}
+
+.nav-mode {
+  background: linear-gradient(135deg, #e7efe4, #f2f7ee);
+  color: #3a5d3a;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 18px;
+  font-weight: 700;
+  box-shadow: inset 0 0 0 1px rgba(58, 93, 58, 0.15);
+}
+
+.nav-back {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 10px 16px;
+  border-radius: 999px;
+
+  background: #f3f6f1;
+  color: #3a5d3a;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.nav-back:hover {
+  background: #e7efe4;
+  transform: translateX(-2px);
+}

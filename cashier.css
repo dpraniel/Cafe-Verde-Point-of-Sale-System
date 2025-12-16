@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: url("https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?fm=jpg&q=60&w=3000")
+    no-repeat center center fixed;
+  background-size: cover;
+  font-family: "Poppins", sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+  z-index: -1;
+}
+
+/* Frosted white box */
+.login-box {
+  width: 380px;
+  padding: 28px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+/* Logo */
+.logo {
+  width: 100px;
+  border-radius: 10px;
+}
+
+/* Button styling (same as login) */
+.btn-success {
+  background: #3a5d3a !important;
+  border: none !important;
+  border-radius: 8px !important;
+}
+
+.btn-success:hover {
+  background: #2d482d !important;
+}
+
+.btn-danger {
+  background: #c8483f !important;
+  border-radius: 8px !important;
+  border: none !important;
+}
+
+.btn-danger:hover {
+  background: #a83a33 !important;
+}
+button {
+  padding: 10px 0;
+  font-weight: 600;
+}

@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  font-family: "Poppins", sans-serif !important;
+}
+
+body {
+  background: linear-gradient(#f3f6f1, #e8eee3) !important;
+  font-family: "Poppins", sans-serif !important;
+}
+
+/* PAGE TITLE */
+.page-title {
+  font-size: 28px;
+  color: #2f4f2f;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/*FILTER BAR */
+.filter-box {
+  background: white;
+  padding: 15px;
+  border-radius: 25px;
+  border: 1px solid #e3e1dc;
+  margin-bottom: 30px;
+  position: sticky;
+  top: 10px;
+  z-index: 90;
+}
+
+/* ORDERS TOP BAR*/
+.orders-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.orders-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.orders-title h2 {
+  margin: 0;
+  color: #2f4f2f;
+  font-weight: 700;
+}
+
+.orders-logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* BACK TO DASHBOARD BUTTON */
+.nav-btn {
+  background: #f3f6f1;
+  border: 1px solid #2f4f2f;
+  color: #2f4f2f;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-btn:hover {
+  background: #e3eadf;
+}
+
+/*  ORDER CARD*/
+.order-card {
+  background: white;
+  border-radius: 25px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border-left: 4px solid #2f4f2f;
+  transition: 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.order-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18);
+}
+
+/* Pending highlight */
+.order-card.pending {
+  border-left-color: #ffc107;
+}
+
+/*  ORDER HEADER */
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+}
+
+.order-header h5 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+/*ORDER DETAILS */
+.order-text {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.order-total {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2d6a2d;
+  margin-top: 5px;
+}
+
+/* STATUS BADGES= */
+.badge-success {
+  background: #2f4f2f !important;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.badge-warning {
+  background: #e0c97f !important;
+  color: black;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* ITEMS */
+.items-title {
+  font-weight: bold;
+  margin-top: 20px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 10px 0;
+}
+
+/* ORDER ACTION BUTTONS */
+.order-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}

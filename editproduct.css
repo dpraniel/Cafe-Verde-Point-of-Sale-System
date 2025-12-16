@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+body {
+  background: #f3f6f1;
+  background-image: radial-gradient(circle, #e8eee4 1px, transparent 1px);
+  background-size: 40px 40px;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+}
+
+/*SIDEBAR*/
+.side-panel {
+  width: 220px;
+  background: white;
+  padding: 20px;
+  height: 100vh;
+  position: fixed;
+  border-right: 1px solid #ddd;
+}
+
+.side-title {
+  font-weight: bold;
+  color: #2f4f2f;
+  margin-bottom: 20px;
+}
+
+.side-link {
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-weight: bold;
+  color: #333;
+  text-decoration: none;
+  gap: 8px;
+}
+
+.side-link:hover {
+  background: #eef2ec;
+}
+
+.side-link.active {
+  background: #2f4f2f;
+  color: white;
+}
+
+/* FORM POSITIONING (Add + Edit Product) */
+.form-wrapper {
+  margin-left: 260px;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.form-card {
+  background: white;
+  padding: 40px;
+  width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Title */
+.form-title,
+h2 {
+  text-align: center;
+  font-weight: bold;
+  color: #2f4f2f;
+  margin-bottom: 25px;
+}
+
+/*INPUT FIELDS */
+.form-card input,
+.form-card select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-top: 5px;
+  margin-bottom: 18px;
+}
+
+/* SUBMIT BUTTON*/
+.btn-submit,
+.update-btn {
+  background: #2f4f2f;
+  color: white;
+  width: 100%;
+  padding: 12px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+}
+
+.btn-submit:hover,
+.update-btn:hover {
+  background: #244024;
+}
+
+/*EDIT PRODUCT SPECIFIC STYLE */
+.edit-card {
+  background: white;
+  padding: 30px;
+  width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  margin: 0 auto;
+}
+
+.current-image {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}

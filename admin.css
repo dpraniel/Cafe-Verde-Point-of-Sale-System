@@ -1,0 +1,50 @@
+/* GLOBAL BODY STYLE*/
+body {
+  margin: 0;
+  padding: 0;
+  background: url("https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Z3JlZW4lMjBjYWZlfGVufDB8fDB8fHww")
+    no-repeat center center fixed;
+  background-size: cover;
+
+  font-family: "Poppins", sans-serif !important;
+}
+
+/* LOGIN BOX */
+.login-box {
+  width: 380px;
+  padding: 25px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Logo */
+.logo {
+  width: 100px;
+  border-radius: 10px;
+  filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.2));
+}
+
+/* Labels */
+label {
+  font-weight: 600;
+  color: #3a5d3a;
+}
+
+/* Inputs */
+input.form-control {
+  border-radius: 8px;
+  border: 1px solid #cccccc;
+}
+
+/* Login Button */
+button {
+  background: #3a5d3a !important;
+  border-radius: 8px !important;
+}
+
+button:hover {
+  background: #2d482d !important;
+}
